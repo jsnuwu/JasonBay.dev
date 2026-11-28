@@ -11,6 +11,7 @@
   opacity: 0;
   will-change: transform;
   mix-blend-mode: difference;
+  transition: opacity 0.2s ease;
 }
 
 .custom-cursor.is-visible {
@@ -25,6 +26,10 @@
   border: 1px solid transparent;
   opacity: 0;
   transform: scale(0.6);
+  transition:
+    opacity 0.3s ease,
+    transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.3s ease;
 }
 
 .custom-cursor.is-interactive::before {
@@ -40,6 +45,9 @@
   border-radius: 50%;
   background: #ffffff;
   transform: scale(0.4545);
+  transition:
+    transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+    border-radius 0.25s ease;
 }
 
 .custom-cursor.is-interactive .custom-cursor-dot {

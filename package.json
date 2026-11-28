@@ -7,7 +7,6 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "postbuild": "node scripts/copy-page-entries.mjs",
     "preview": "vite preview",
     "lint": "eslint .",
     "predeploy": "npm run build",
