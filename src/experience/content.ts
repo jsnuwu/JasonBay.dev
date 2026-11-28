@@ -89,6 +89,7 @@ export function getSectionNodes(lang: Lang): SectionNode[] {
       scale: 1.2,
     },
     { id: "work", label: "PORTFOLIO", scale: 1.35 },
+    { id: "social", label: "SOCIAL MEDIA", scale: 1 },
     { id: "contact", label: de ? "KONTAKT" : "CONTACT", scale: 1.05 },
   ];
 
